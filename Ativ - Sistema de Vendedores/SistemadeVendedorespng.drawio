@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Página-1" id="aVmIeZWUM_mCoEyroBtX">
+    <mxGraphModel dx="1050" dy="562" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MARR17mxCm1xgdyBLIlq-6" edge="1" parent="1" source="MARR17mxCm1xgdyBLIlq-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="MARR17mxCm1xgdyBLIlq-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MARR17mxCm1xgdyBLIlq-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Início" vertex="1">
+          <mxGeometry height="52" width="143" x="342" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="MARR17mxCm1xgdyBLIlq-8" edge="1" parent="1" source="MARR17mxCm1xgdyBLIlq-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MARR17mxCm1xgdyBLIlq-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MARR17mxCm1xgdyBLIlq-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Importar array de vendedores" vertex="1">
+          <mxGeometry height="52" width="199" x="314" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-3" edge="1" parent="1" source="MARR17mxCm1xgdyBLIlq-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="g6zy2-lgqqdGHxJIpsRV-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MARR17mxCm1xgdyBLIlq-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cadastrar novo&lt;div&gt;&amp;nbsp;vendedor&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="179.5" x="324.25" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-7" edge="1" parent="1" source="MARR17mxCm1xgdyBLIlq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="g6zy2-lgqqdGHxJIpsRV-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MARR17mxCm1xgdyBLIlq-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;Listar&amp;nbsp;vendedores" vertex="1">
+          <mxGeometry height="52" width="221" x="303" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-4" edge="1" parent="1" source="g6zy2-lgqqdGHxJIpsRV-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MARR17mxCm1xgdyBLIlq-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Adicionar&amp;nbsp;vendedor ao array" vertex="1">
+          <mxGeometry height="52" width="221" x="303" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-9" edge="1" parent="1" source="g6zy2-lgqqdGHxJIpsRV-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="523.3999938964844" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Percorrer&amp;nbsp;vendedores&amp;nbsp;com forEach&amp;nbsp;" vertex="1">
+          <mxGeometry height="52" width="221" x="303.5" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-11" edge="1" parent="1" source="g6zy2-lgqqdGHxJIpsRV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="g6zy2-lgqqdGHxJIpsRV-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-8" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.loop_limit;whiteSpace=wrap;" value="&amp;nbsp;Exibir vendedores&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="217.5" x="303.5" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-13" edge="1" parent="1" source="g6zy2-lgqqdGHxJIpsRV-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="g6zy2-lgqqdGHxJIpsRV-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Realizar Busca Geral" vertex="1">
+          <mxGeometry height="52" width="221" x="301.75" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-15" edge="1" parent="1" source="g6zy2-lgqqdGHxJIpsRV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="g6zy2-lgqqdGHxJIpsRV-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Percorrer Dados dos Vendedores" vertex="1">
+          <mxGeometry height="52" width="221" x="301.75" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="O Dado contem a busca?" vertex="1">
+          <mxGeometry height="52" width="221" x="301.75" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="848" as="geometry" />
+        </mxCell>
+        <mxCell id="g6zy2-lgqqdGHxJIpsRV-25" edge="1" parent="1" source="g6zy2-lgqqdGHxJIpsRV-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.417;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="g6zy2-lgqqdGHxJIpsRV-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SVXuJ6Day3_VNTt4JI3i" name="Página-2">
+    <mxGraphModel dx="1050" dy="562" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
